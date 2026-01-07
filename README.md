@@ -20,6 +20,11 @@
 - **Frontend**: ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 - **Backend**: ![PHP](https://img.shields.io/badge/php-%23777BB1.svg?style=for-the-badge&logo=php&logoColor=white)
 - **Library**: [ExcelJS](https://github.com/exceljs/exceljs) (Excel Logic)
+### 🖥️ Development Environment
+<p align="left">
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Virtualization-Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+</p>
 
 ---
 
